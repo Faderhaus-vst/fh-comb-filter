@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#22d3ee" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Kammfilter: gleichmäßige Zähne -->
+    <path d="M48 176 C60 176 62 84 72 84 C82 84 84 176 96 176 C108 176 110 84 120 84 C130 84 132 176 144 176 C156 176 158 84 168 84 C178 84 180 176 192 176 H208"/>
+  </g>
+</svg>
