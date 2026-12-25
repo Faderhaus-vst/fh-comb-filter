@@ -73,7 +73,7 @@ int main()
         r.check (near (change, 0.0f, 0.6f), "Feedback " + fmt (fb * 100.0f, 0) + " %, Rauschen: Pegel " + fmt (change, 1) + " dB (soll 0)");
     }
 
-    // Pegel mit Standardwerten (wie im kHs-Vergleich): 1 kHz bei -18 dBFS und rosa-ähnliches Rauschen
+    // Pegel mit Standardwerten (wie im Referenz-Vergleich): 1 kHz bei -18 dBFS und rosa-ähnliches Rauschen
     {
         const CombFilterDsp::Settings s;
         const auto tone = measureDb (s, 1000.0);
